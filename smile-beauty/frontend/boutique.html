@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boutique — Smile Beauty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="topbar">Explorez nos robes par style, taille et occasion.</div>
+  <header class="header glass">
+    <a class="brand" href="index.html"><img src="assets/img/logo-placeholder.svg" class="logo" alt="Smile Beauty"><div><span>Smile Beauty</span><small>Fashion Boutique</small></div></a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Accueil</a>
+      <a href="boutique.html" class="active">Boutique</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions"><a class="icon-btn" href="panier.html">🛍️ <span id="cartCount">0</span></a><button class="menu-btn" id="menuBtn">☰</button></div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero compact">
+      <p class="eyebrow">Catalogue</p>
+      <h1>Notre boutique</h1>
+      <p>Choisissez votre robe idéale, ajoutez-la au panier ou commandez directement par WhatsApp.</p>
+    </section>
+
+    <section class="section filters-row">
+      <input type="search" id="searchInput" placeholder="Rechercher une robe..." class="input">
+      <select id="categoryFilter" class="input">
+        <option value="all">Toutes les catégories</option>
+        <option value="soiree">Soirée</option>
+        <option value="marriage">Invité mariage</option>
+        <option value="minimal">Minimal chic</option>
+        <option value="luxury">Collection luxe</option>
+      </select>
+      <select id="sortFilter" class="input">
+        <option value="default">Tri par défaut</option>
+        <option value="price-asc">Prix croissant</option>
+        <option value="price-desc">Prix décroissant</option>
+      </select>
+    </section>
+
+    <section class="section">
+      <div class="products-grid" id="shopProducts"></div>
+    </section>
+  </main>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panier — Smile Beauty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="topbar">Votre sélection est enregistrée localement sur cet appareil.</div>
+  <header class="header glass">
+    <a class="brand" href="index.html"><img src="assets/img/logo-placeholder.svg" class="logo" alt="Smile Beauty"><div><span>Smile Beauty</span><small>Fashion Boutique</small></div></a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Accueil</a>
+      <a href="boutique.html">Boutique</a>
+      <a href="panier.html" class="active">Panier</a>
+      <a href="checkout.html">Paiement</a>
+    </nav>
+    <div class="header-actions"><a class="icon-btn" href="panier.html">🛍️ <span id="cartCount">0</span></a><button class="menu-btn" id="menuBtn">☰</button></div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero compact">
+      <p class="eyebrow">Panier</p>
+      <h1>Votre commande</h1>
+      <p>Vérifiez vos articles avant de passer au paiement ou d’ouvrir WhatsApp.</p>
+    </section>
+
+    <section class="section cart-layout">
+      <div id="cartItems" class="cart-items"></div>
+      <aside class="cart-summary">
+        <h3>Résumé</h3>
+        <div class="summary-line"><span>Sous-total</span><strong id="subtotal">0 FCFA</strong></div>
+        <div class="summary-line"><span>Livraison</span><strong>À confirmer</strong></div>
+        <a href="checkout.html" class="btn btn-primary btn-block">Passer au paiement</a>
+        <button id="whatsappOrderBtn" class="btn btn-secondary btn-block">Commander via WhatsApp</button>
+      </aside>
+    </section>
+  </main>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

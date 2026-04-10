@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paiement — Smile Beauty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="topbar">Les paiements sont initialisés côté serveur pour plus de sécurité.</div>
+  <header class="header glass">
+    <a class="brand" href="index.html"><img src="assets/img/logo-placeholder.svg" class="logo" alt="Smile Beauty"><div><span>Smile Beauty</span><small>Fashion Boutique</small></div></a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Accueil</a>
+      <a href="boutique.html">Boutique</a>
+      <a href="panier.html">Panier</a>
+      <a href="checkout.html" class="active">Paiement</a>
+    </nav>
+    <div class="header-actions"><a class="icon-btn" href="panier.html">🛍️ <span id="cartCount">0</span></a><button class="menu-btn" id="menuBtn">☰</button></div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero compact">
+      <p class="eyebrow">Checkout</p>
+      <h1>Finaliser votre commande</h1>
+      <p>Choisissez votre mode de paiement ou confirmez via WhatsApp.</p>
+    </section>
+
+    <section class="section checkout-layout">
+      <form id="checkoutForm" class="checkout-form">
+        <div class="grid-2">
+          <input class="input" name="fullName" placeholder="Nom complet" required>
+          <input class="input" name="phone" placeholder="Téléphone" required>
+          <input class="input" name="email" type="email" placeholder="Email">
+          <input class="input" name="city" placeholder="Ville" required>
+        </div>
+        <textarea class="input" name="address" placeholder="Adresse / lieu de livraison" rows="4" required></textarea>
+        <select class="input" name="paymentMethod" required>
+          <option value="wave">Wave</option>
+          <option value="orange-money">Orange Money</option>
+          <option value="whatsapp">WhatsApp</option>
+        </select>
+        <button type="submit" class="btn btn-primary btn-block">Lancer la commande</button>
+        <p class="form-note">Pour Wave et Orange Money, configure tes identifiants dans le backend avant mise en production.</p>
+        <div id="paymentMessage" class="alert"></div>
+      </form>
+
+      <aside class="cart-summary">
+        <h3>Votre panier</h3>
+        <div id="checkoutItems"></div>
+        <div class="summary-line"><span>Total estimé</span><strong id="checkoutTotal">0 FCFA</strong></div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

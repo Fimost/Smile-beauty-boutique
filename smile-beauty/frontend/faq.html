@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ — Smile Beauty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="topbar">Questions fréquentes sur les commandes et paiements.</div>
+  <header class="header glass">
+    <a class="brand" href="index.html"><img src="assets/img/logo-placeholder.svg" class="logo" alt="Smile Beauty"><div><span>Smile Beauty</span><small>Fashion Boutique</small></div></a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Accueil</a>
+      <a href="boutique.html">Boutique</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="faq.html" class="active">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions"><a class="icon-btn" href="panier.html">🛍️ <span id="cartCount">0</span></a><button class="menu-btn" id="menuBtn">☰</button></div>
+  </header>
+  <main class="page-main">
+    <section class="page-hero compact"><p class="eyebrow">FAQ</p><h1>Tout ce qu’il faut savoir</h1></section>
+    <section class="section faq-list">
+      <details open><summary>Quels moyens de paiement sont disponibles ?</summary><p>Wave, Orange Money, et validation manuelle via WhatsApp.</p></details>
+      <details><summary>Puis-je commander directement sur WhatsApp ?</summary><p>Oui. Le site prépare automatiquement un message avec le contenu du panier.</p></details>
+      <details><summary>Les paiements mobile money sont-ils déjà actifs ?</summary><p>Le projet est prêt, mais tu dois renseigner tes identifiants marchands officiels dans le backend.</p></details>
+      <details><summary>Comment modifier les produits ?</summary><p>Tu peux éditer le fichier products.js côté front ou brancher la base de données backend.</p></details>
+    </section>
+  </main>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Smile Beauty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="topbar">Contact direct via formulaire ou WhatsApp.</div>
+  <header class="header glass">
+    <a class="brand" href="index.html"><img src="assets/img/logo-placeholder.svg" class="logo" alt="Smile Beauty"><div><span>Smile Beauty</span><small>Fashion Boutique</small></div></a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Accueil</a>
+      <a href="boutique.html">Boutique</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <div class="header-actions"><a class="icon-btn" href="panier.html">🛍️ <span id="cartCount">0</span></a><button class="menu-btn" id="menuBtn">☰</button></div>
+  </header>
+  <main class="page-main">
+    <section class="page-hero compact"><p class="eyebrow">Contact</p><h1>Parlons de votre commande</h1><p>Nous vous répondons rapidement pour toute demande de taille, disponibilité ou livraison.</p></section>
+    <section class="section contact-grid">
+      <form class="checkout-form" id="contactForm">
+        <input class="input" name="name" placeholder="Votre nom" required>
+        <input class="input" name="phone" placeholder="Téléphone / WhatsApp" required>
+        <input class="input" name="email" type="email" placeholder="Email">
+        <textarea class="input" name="message" rows="5" placeholder="Votre message" required></textarea>
+        <button class="btn btn-primary btn-block" type="submit">Envoyer sur WhatsApp</button>
+      </form>
+      <div class="contact-card">
+        <h3>Informations</h3>
+        <p><strong>WhatsApp :</strong> +225 07 79 74 37 97</p>
+        <p><strong>Mode de commande :</strong> Boutique, panier, checkout ou WhatsApp direct</p>
+        <p><strong>Paiements :</strong> Wave, Orange Money</p>
+      </div>
+    </section>
+  </main>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
